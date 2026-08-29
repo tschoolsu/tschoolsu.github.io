@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
             items.forEach(item => {
                 const div = document.createElement('div');
                 div.className = 'ann-item';
-                let tagsHtml = item.tags.map(t => `<span style="background:#eee; padding:2px 8px; border-radius:10px; font-size:0.8rem; margin-right:5px;">${t}</span>`).join('');
+                let tagsHtml = item.tags.map(t => `<span>${t}</span>`).join('');
                 div.innerHTML = `
                     <div class="ann-title">${item.title}</div>
                     <div class="ann-meta">
@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         function renderTeamCards(members, container) {
-            container.innerHTML = members.length ? '' : '<p style="grid-column: 1/-1; text-align: center; color: #666;">目前尚無資料</p>';
+            container.innerHTML = members.length ? '' : '<p style="grid-column: 1/-1; text-align: center; color: var(--muted-foreground);">目前尚無資料</p>';
             members.forEach(member => {
                 const div = document.createElement('div');
                 div.className = 'card team-card';

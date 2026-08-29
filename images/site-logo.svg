@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" role="img" aria-labelledby="title description">
+  <title id="title">T-Pass</title>
+  <desc id="description">臺北市數位實驗高中學生會 T-Pass 字標</desc>
+  <text
+    x="2"
+    y="36"
+    fill="oklch(0.21 0.01 264)"
+    font-family="Plus Jakarta Sans, Geist Sans, Arial, sans-serif"
+    font-size="38"
+    font-weight="800"
+    letter-spacing="-2"
+  >T<tspan fill="oklch(0.62 0.16 150)">-</tspan>Pass</text>
+</svg>
