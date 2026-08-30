@@ -83,6 +83,10 @@ a {
     text-decoration: none;
 }
 
+button {
+    font: inherit;
+}
+
 a,
 button,
 .hamburger,
@@ -346,7 +350,8 @@ hr {
 .btn-main,
 .org-btn,
 .team-more-btn,
-.page-btn {
+.page-btn,
+.retry-btn {
     border: 2px solid var(--border);
     border-radius: 1.4rem;
     box-shadow: var(--shadow-medium);
@@ -358,7 +363,8 @@ hr {
 .btn-main:hover,
 .org-btn:hover,
 .team-more-btn:hover,
-.page-btn:hover {
+.page-btn:hover,
+.retry-btn:hover {
     transform: translate(-2px, -2px);
     box-shadow: var(--shadow-medium-hover);
 }
@@ -366,7 +372,8 @@ hr {
 .btn-main:active,
 .org-btn:active,
 .team-more-btn:active,
-.page-btn:active {
+.page-btn:active,
+.retry-btn:active {
     transform: translate(1px, 1px);
     box-shadow: var(--shadow-medium-active);
 }
@@ -543,6 +550,34 @@ hr {
 }
 
 /* Loading and pagination */
+.load-error {
+    width: min(100%, 34rem);
+    margin: 1.5rem auto;
+    padding: 1.25rem;
+    display: grid;
+    justify-items: center;
+    gap: 1rem;
+    border: 2px solid var(--border);
+    border-radius: 1.8rem;
+    background: var(--rose-card);
+    box-shadow: var(--shadow-large);
+    color: var(--rose-text);
+    text-align: center;
+}
+
+.retry-btn {
+    padding: 0.55rem 1rem;
+    background: var(--card);
+    color: var(--foreground);
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    padding: 1.25rem;
+    color: var(--muted-foreground);
+    text-align: center;
+}
+
 .spinner {
     width: 2.5rem;
     height: 2.5rem;

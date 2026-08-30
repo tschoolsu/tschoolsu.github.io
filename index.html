@@ -6,7 +6,7 @@
     <title>臺北市數位實驗高中學生會</title>
     <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20260830-1">
 </head>
 <body>
     <!-- 導覽列 -->
@@ -15,8 +15,8 @@
             <a href="index.html" class="brand">
                 <img src="images/site-logo.svg" alt="T-Pass">
             </a>
-            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
-            <div class="nav-menu">
+            <button class="hamburger" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="nav-menu"><i class="fa-solid fa-bars"></i></button>
+            <div class="nav-menu" id="nav-menu">
                 <a href="index.html" class="nav-link active">首頁</a>
                 <a href="about.html" class="nav-link">關於我們</a>
                 <a href="organization.html" class="nav-link">組織架構</a>
@@ -98,13 +98,13 @@
         <div class="modal-content">
             <div class="modal-header">
                 <h2 id="modal-title">標題</h2>
-                <span class="close-button close-btn">&times;</span>
+                <button type="button" class="close-button close-btn" aria-label="關閉公告">&times;</button>
             </div>
             <p id="modal-date" style="padding: 15px 30px 0; color: var(--muted-foreground); font-size: 0.9rem;"></p>
             <div id="modal-body" class="modal-body"></div>
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20260830-1"></script>
 </body>
 </html>
